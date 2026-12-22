@@ -1,11 +1,11 @@
 {
-  "name": "sliding_puzzle",
-  "short_name": "sliding_puzzle",
-  "start_url": "/SlidingPuzzleWeb/",
+  "name": "Sliding Puzzle",
+  "short_name": "8 Puzzle",
+  "start_url": ".",
   "display": "standalone",
   "background_color": "#0175C2",
   "theme_color": "#0175C2",
-  "description": "A new Flutter project.",
+  "description": "A 3x3 tactile sliding puzzle game.",
   "orientation": "portrait-primary",
   "prefer_related_applications": false,
   "icons": [
